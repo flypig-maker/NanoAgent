@@ -8,6 +8,16 @@
 
 提供三种运行方式：**CLI 终端**、**Web Execution Console（Langfuse 风格 Trace 树与执行流程图）**、**飞书长连接 Bot（含定时任务与心跳巡检）**。
 
+## 界面预览
+
+### Web Execution Console（深色主题 · 并行执行流程图与多会话）
+
+![NanoAgent Web Execution Console](docs/assets/console-flow.png)
+
+### 飞书长连接 Bot（互动卡片审批与原地状态刷新）
+
+![NanoAgent 飞书互动卡片审批](docs/assets/feishu-card.png)
+
 ## 架构分层
 
 ```text
